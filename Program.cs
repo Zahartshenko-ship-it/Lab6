@@ -160,7 +160,7 @@ internal class Program
             book.Author
         };
 
-        Console.WriteLine("Анонимный объект книги:");
+        Console.WriteLine("\nАнонимный объект книги:");
         Console.WriteLine($"Название: {bookPreview.Title}");
         Console.WriteLine($"Автор: {bookPreview.Author}");
 
@@ -175,7 +175,7 @@ internal class Program
             new { X = rng.Next(0, 101), Y = rng.Next(0, 101) }
         };
 
-        Console.WriteLine("Массив координат:");
+        Console.WriteLine("\nМассив координат:");
         for (int i = 0; i < pointCount; i++)
         {
             var pt = points[i];
