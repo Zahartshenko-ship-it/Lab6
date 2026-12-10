@@ -52,6 +52,16 @@ public static class StringExtensions
             return (char)(symbol + ('a' - 'A'));
         }
 
+        if (symbol >= 'А' && symbol <= 'Я')
+        {
+            return (char)(symbol + ('а' - 'А'));
+        }
+
+        if (symbol == 'Ё')
+        {
+            return 'ё';
+        }
+
         return symbol;
     }
 }
